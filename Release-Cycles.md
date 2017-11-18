@@ -1,5 +1,5 @@
 # v1 : Start making the website dynamic
-Release date : *pending decision*
+Release date : 25th November
 
 Release manager : [@rrmerugu](https://github.com/rrmerugu)
 
