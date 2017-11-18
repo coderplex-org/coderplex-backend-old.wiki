@@ -1,4 +1,4 @@
-# v2 : Proposed feature set
+# v1 : Start making the website dynamic
 Release date : *pending decision*
 
 Release manager : [@rrmerugu](https://github.com/rrmerugu)
