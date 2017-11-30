@@ -1,7 +1,7 @@
 # v1 : Start making the website dynamic
-Release date : 25th November
+Release date : 30th November
 
-Release manager : [@rrmerugu](https://github.com/rrmerugu)
+Release manager : [@pbteja1998](https://github.com/pbteja1998)
 
 ### Profiles / Authentication
 - Users should be able to login using GitHub / LinkedIn
