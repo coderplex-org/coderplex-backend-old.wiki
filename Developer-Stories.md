@@ -6,8 +6,6 @@ Here we'll maintain all the dynamic features of the website from the developers 
 - Roles
   - Admin : Can create new events, see dashboard with details of members
   - Member/User : Can enroll into guides, RSVP to events, edit profile / account details
-- Enroll, complete challenge, progress tracking of guides
-- Events : Admins can create new events, members can RSVP / Attend
 - Jobs page (Submit new job / Apply)
 - Edit and create new learn guides
 - Notifications (General updates)
